@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CodexCalc Universe — by OG FAZAL</title>
+<title>CodexCalc Universe</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -289,7 +289,7 @@ footer strong{color:#818cf8;opacity:1}
   <div class="hero" id="heroSection">
     <div class="hero-badge">✦ PREMIUM CALCULATOR PLATFORM</div>
     <h1 class="hero-title"><span class="grad">CodexCalc Universe</span></h1>
-    <p class="hero-sub">150+ tools · 8 categories · Built by OG FAZAL</p>
+    <p class="hero-sub">150+ tools · 8 categories</p>
     <div class="stats-row">
       <div class="stat-pill">⚡ 150+ Tools</div>
       <div class="stat-pill">💎 8 Categories</div>
@@ -352,7 +352,7 @@ footer strong{color:#818cf8;opacity:1}
 </main>
 
 <footer>
-  <div>Powered by <strong>OG FAZAL</strong> · <strong>CodexCalc Universe</strong> · <a href="https://t.me/codexstudys" target="_blank" style="color:#818cf8;text-decoration:none;opacity:1">@codexstudys</a></div>
+  <div>Powered by <strong>CodexCalc Universe</strong> · <a href="https://t.me/codexstudys" target="_blank" style="color:#818cf8;text-decoration:none;opacity:1">@codexstudys</a></div>
   <div style="margin-top:6px">150+ Premium Tools · Made with ❤️ in India</div>
 </footer>
 
@@ -1048,7 +1048,7 @@ function buildTool(t){const id=t.id;
     <div id="wcStats" style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px"></div></div>`;
 
   if(id===69)return`<div class="tool-form">
-    <textarea class="inp" id="caseIn" rows="4" placeholder="Enter text..." oninput="renderCases()">Hello World! CodexCalc Universe by OG FAZAL</textarea>
+    <textarea class="inp" id="caseIn" rows="4" placeholder="Enter text..." oninput="renderCases()">Hello World! CodexCalc Universe</textarea>
     <div id="caseOut"></div></div>`;
 
   if(id===70)return`<div class="tool-form">
@@ -1090,7 +1090,7 @@ function buildTool(t){const id=t.id;
   // DEVELOPER
   if(id===81||id===82||id===83||id===84)return`<div class="tool-form">
     <div class="two-col" style="align-items:flex-start">
-      <div class="field-group" style="flex:1"><label>Input</label><textarea class="inp inp-mono" id="jfIn" rows="10" placeholder="Paste JSON here...">${'{"name":"OG FAZAL","app":"CodexCalc","version":2}'}</textarea></div>
+      <div class="field-group" style="flex:1"><label>Input</label><textarea class="inp inp-mono" id="jfIn" rows="10" placeholder="Paste JSON here...">${'{"name":"John","app":"CodexCalc","version":2}'}</textarea></div>
       <div class="field-group" style="flex:1"><label>Output <button class="copy-badge" id="jfCopy" onclick="copyText(document.getElementById('jfOut').value,'jfCopy')">Copy</button></label><textarea class="inp inp-mono" id="jfOut" rows="10" readonly style="color:#10b981"></textarea></div>
     </div>
     <div id="jfErr"></div>
@@ -1098,13 +1098,13 @@ function buildTool(t){const id=t.id;
 
   if(id===82)return`<div class="tool-form">
     <div class="two-col"><div class="field-group"><label>Pattern</label><input id="rx1" class="inp inp-mono" value="[A-Z][a-z]+" oninput="testRegex()"></div><div class="field-group"><label>Flags</label><input id="rx2" class="inp inp-mono" value="g" oninput="testRegex()"></div></div>
-    <div class="field-group"><label>Test Text</label><textarea class="inp" id="rx3" rows="5" oninput="testRegex()">Hello World! CodexCalc Universe by OG FAZAL.</textarea></div>
+    <div class="field-group"><label>Test Text</label><textarea class="inp" id="rx3" rows="5" oninput="testRegex()">Hello World! CodexCalc Universe.</textarea></div>
     <div class="field-group"><label>Matches Highlighted</label><div class="code-out" id="rxHL" style="color:rgba(255,255,255,.75)"></div></div>
     <div id="rxRes"></div></div>`;
 
   if(id===83)return`<div class="tool-form">
     <div class="two-col" style="align-items:flex-start">
-      <div class="field-group" style="flex:1"><label>Markdown</label><textarea class="inp inp-mono" id="mdIn" rows="12" oninput="renderMD()"># CodexCalc Universe\n\nBy **OG FAZAL**\n\n## Features\n- 150+ Tools\n- Premium Dark UI\n- Mobile Responsive\n\n> *Best calculator platform!*</textarea></div>
+      <div class="field-group" style="flex:1"><label>Markdown</label><textarea class="inp inp-mono" id="mdIn" rows="12" oninput="renderMD()"># CodexCalc Universe\n\n## Features\n- 150+ Tools\n- Premium Dark UI\n- Mobile Responsive\n\n> *Best calculator platform!*</textarea></div>
       <div class="field-group" style="flex:1"><label>Preview</label><div class="code-out" id="mdOut" style="min-height:200px;font-family:var(--font);color:rgba(255,255,255,.85)"></div></div>
     </div></div>`;
 
@@ -1142,7 +1142,7 @@ function buildTool(t){const id=t.id;
 
   if(id===90)return`<div class="tool-form">
     <div class="field-group"><label>Page Title</label><input class="inp" id="mt1" value="CodexCalc Universe" oninput="genMeta()"></div>
-    <div class="field-group"><label>Description</label><input class="inp" id="mt2" value="Premium calculator platform 150+ tools by OG FAZAL" oninput="genMeta()"></div>
+    <div class="field-group"><label>Description</label><input class="inp" id="mt2" value="Premium calculator platform 150+ tools" oninput="genMeta()"></div>
     <div class="field-group"><label>Keywords</label><input class="inp" id="mt3" value="calculator, tools, finance, math" oninput="genMeta()"></div>
     <div class="field-group"><label>URL</label><input class="inp" id="mt4" value="https://codexcalc.app" oninput="genMeta()"></div>
     <div class="field-group"><label>Output <button class="copy-badge" id="mtCopy" onclick="copyText(document.getElementById('mtOut').textContent,'mtCopy')">Copy</button></label><div class="code-out inp-mono" id="mtOut" style="font-size:11px"></div></div></div>`;
@@ -1156,13 +1156,13 @@ function buildTool(t){const id=t.id;
 
   if(id===92)return`<div class="tool-form">
     <div class="two-col" style="align-items:flex-start">
-      <div class="field-group" style="flex:1"><label>CSV Input</label><textarea class="inp inp-mono" id="csvIn" rows="8">name,age,city\nOG FAZAL,22,Mumbai\nAlice,25,Delhi\nBob,20,Bangalore</textarea></div>
+      <div class="field-group" style="flex:1"><label>CSV Input</label><textarea class="inp inp-mono" id="csvIn" rows="8">name,age,city\nJohn,22,Mumbai\nAlice,25,Delhi\nBob,20,Bangalore</textarea></div>
       <div class="field-group" style="flex:1"><label>JSON Output <button class="copy-badge" id="csvCopy" onclick="copyText(document.getElementById('csvOut').value,'csvCopy')">Copy</button></label><textarea class="inp inp-mono" id="csvOut" rows="8" readonly style="color:#10b981"></textarea></div>
     </div>
     <button class="btn" onclick="csvToJSON()">⚡ Convert</button></div>`;
 
   if(id===93)return`<div class="tool-form">
-    <div class="field-group"><label>Input Text</label><input class="inp" id="slug1" value="Hello World! This is OG FAZAL's tool" oninput="genSlug()"></div>
+    <div class="field-group"><label>Input Text</label><input class="inp" id="slug1" value="Hello World! This is CodexCalc's tool" oninput="genSlug()"></div>
     <div class="field-group"><label>Slug <button class="copy-badge" id="slugCopy" onclick="copyText(document.getElementById('slugOut').textContent,'slugCopy')">Copy</button></label><div class="code-out" id="slugOut" style="color:#06b6d4"></div></div></div>`;
 
   if(id===94)return`<div class="tool-form">
@@ -1174,7 +1174,7 @@ function buildTool(t){const id=t.id;
     <div id="liRes"></div></div>`;
 
   if(id===95)return`<div class="tool-form">
-    <div class="field-group"><label>Input Text</label><textarea class="inp" id="sha1" rows="4" placeholder="Enter text to hash..." oninput="genSHA()">CodexCalc Universe by OG FAZAL</textarea></div>
+    <div class="field-group"><label>Input Text</label><textarea class="inp" id="sha1" rows="4" placeholder="Enter text to hash..." oninput="genSHA()">CodexCalc Universe</textarea></div>
     <div class="field-group"><label>SHA256 Hash <button class="copy-badge" id="shaCopy" onclick="copyText(document.getElementById('shaOut').textContent,'shaCopy')">Copy</button></label><div class="code-out inp-mono" id="shaOut" style="color:#06b6d4;font-size:11px;word-break:break-all"></div></div></div>`;
 
   if(id===96)return`<div class="tool-form">
@@ -1490,7 +1490,7 @@ function calcPlanetWeight(){const w=gv("pw1");const el=g("pwRes");if(!el)return;
 function calcMole(){const m=gv("mol1"),mm=gv("mol2");g("molRes").innerHTML=res([{l:"Moles",v:(m/mm).toFixed(4)+" mol",hl:1},{l:"Molecules",v:((m/mm)*6.022e23).toExponential(3)}]);}
 
 // TYPING TEST
-const TYPE_TEXTS=["The quick brown fox jumps over the lazy dog","Practice makes a man perfect in all fields of life","CodexCalc Universe is the best calculator platform by OG FAZAL","Success is not final failure is not fatal it is the courage that counts"];
+const TYPE_TEXTS=["The quick brown fox jumps over the lazy dog","Practice makes a man perfect in all fields of life","CodexCalc Universe is the best calculator platform","Success is not final failure is not fatal it is the courage that counts"];
 let typeTarget=TYPE_TEXTS[0];
 function initTyping(){typingStarted=false;typingTime=0;typingDone=false;clearInterval(typingInterval);typeTarget=TYPE_TEXTS[Math.floor(Math.random()*TYPE_TEXTS.length)];const tgt=g("typeTarget");const inp=g("typeInput");if(!tgt||!inp)return;inp.value="";tgt.innerHTML=typeTarget.split("").map(c=>`<span class="type-pending">${c}</span>`).join("");if(g("typeTime"))g("typeTime").textContent="0";if(g("typeWPM"))g("typeWPM").textContent="0";if(g("typeRes"))g("typeRes").innerHTML="";}
 function onTypeInput(val){if(typingDone)return;if(!typingStarted){typingStarted=true;typingInterval=setInterval(()=>{typingTime++;if(g("typeTime"))g("typeTime").textContent=typingTime;const w=typeTarget.split(" ").length;if(g("typeWPM"))g("typeWPM").textContent=Math.round((w/typingTime)*60);},1000);}const spans=document.querySelectorAll("#typeTarget span");spans.forEach((s,i)=>{s.className=i<val.length?(val[i]===typeTarget[i]?"type-correct":"type-wrong"):"type-pending";});if(val===typeTarget){typingDone=true;clearInterval(typingInterval);const wpm=Math.round((typeTarget.split(" ").length/typingTime)*60);if(g("typeRes"))g("typeRes").innerHTML=res([{l:"WPM",v:wpm,hl:1},{l:"Time",v:typingTime+"s"},{l:"Accuracy",v:"100%"}]);}}
